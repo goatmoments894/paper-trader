@@ -47,3 +47,9 @@
 2026-12-02 09:28:30 ET    LYV: 0 shares fit (cash left $154.90)
 2026-12-02 09:28:30 ET  risk PASS [open] VRSN x1 limit 328.97 stop 325.68 target 335.55 max loss $3.29 
 2026-12-02 09:28:30 ET    PLACED [open] VRSN id 4503c7fa-cd1b-4fd3-bd1f-48ab19b640a9 status pending_new
+2026-12-02 09:50:20 ET  live CMG: TRIGGERED 9:50 AM at 38.61 (range 37.99-38.55), live 38.61 (2026-12-02T14:49:54)
+2026-12-02 09:50:21 ET  live HWM: triggered but 0 shares fit (cash $20.37, risk 2.59 a share)
+2026-12-02 09:50:21 ET  live EL: triggered but 0 shares fit (cash $20.37, risk 1.00 a share)
+2026-12-02 09:50:21 ET  live UPS: triggered but 0 shares fit (cash $20.37, risk 0.63 a share)
+2026-12-02 09:50:22 ET  risk PASS [orb] CMG x16 limit 38.65 stop 38.27 target 39.41 max loss $6.08 
+2026-12-02 09:50:22 ET    PLACED [orb] CMG id f4e285ae-b642-47af-b783-b1817c4653e8 status pending_new

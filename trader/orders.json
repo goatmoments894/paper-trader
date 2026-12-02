@@ -3,24 +3,24 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "VRSN",
+      "symbol": "CMG",
       "side": "buy",
-      "qty": "1",
+      "qty": "16",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "328.97",
+      "limit_price": "38.65",
       "order_class": "bracket",
-      "take_profit_limit_price": "335.55",
-      "stop_loss_stop_price": "325.68",
-      "why": "buy at the open, breakout_20d, backtest 2R avg +0.37R over 55 sessions; ref 327.66 (2026-12-01T20:59:57)",
+      "take_profit_limit_price": "39.41",
+      "stop_loss_stop_price": "38.27",
+      "why": "opening-range breakout at 9:50 AM, backtest 2R avg +0.28R (fired 27 of 59 sessions)",
       "plan": {
-        "entry": 328.97,
-        "stop": 325.68,
-        "target": 335.55,
-        "risk_per_share": 3.29,
-        "max_loss": 3.29,
-        "setup": "open",
-        "entry_time": "9:30 AM",
+        "entry": 38.65,
+        "stop": 38.27,
+        "target": 39.41,
+        "risk_per_share": 0.38,
+        "max_loss": 6.08,
+        "setup": "orb",
+        "entry_time": "9:50 AM",
         "flat_by": "15:55"
       }
     }

@@ -1,3 +1,27 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "status": "placed",
+      "date": "2026-12-02",
+      "symbol": "VRSN",
+      "side": "buy",
+      "kind": "entry",
+      "how": "open",
+      "qty": "1",
+      "max_loss": 3.29,
+      "id": "4503c7fa-cd1b-4fd3-bd1f-48ab19b640a9",
+      "client_order_id": "pb-open-2026-12-02-VRSN-1796221710",
+      "plan": {
+        "entry": 328.97,
+        "stop": 325.68,
+        "target": 335.55,
+        "risk_per_share": 3.29,
+        "max_loss": 3.29,
+        "setup": "open",
+        "entry_time": "9:30 AM",
+        "flat_by": "15:55"
+      },
+      "why": "buy at the open, breakout_20d, backtest 2R avg +0.37R over 55 sessions; ref 327.66 (2026-12-01T20:59:57)"
+    }
+  ]
 }
