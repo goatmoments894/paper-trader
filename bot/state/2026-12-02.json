@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "orders": [
     {
-      "status": "placed",
+      "status": "cancelled",
       "date": "2026-12-02",
       "symbol": "VRSN",
       "side": "buy",
@@ -187,5 +187,6 @@
       ]
     }
   ],
-  "planned": true
+  "planned": true,
+  "cancelled_unfilled": true
 }

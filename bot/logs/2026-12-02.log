@@ -58,3 +58,9 @@
 2026-12-02 09:55:20 ET  live EL: triggered but 0 shares fit (cash $21.17, risk 0.91 a share)
 2026-12-02 09:55:21 ET  live UPS: triggered but 0 shares fit (cash $21.17, risk 0.86 a share)
 2026-12-02 09:55:22 ET  live HONA: triggered but 0 shares fit (cash $21.17, risk 2.56 a share)
+2026-12-02 10:00:20 ET  cancel: open VRSN buy not filled, cancelled
+2026-12-02 10:00:21 ET  live LNG: triggered but 0 shares fit (cash $21.17, risk 4.49 a share)
+2026-12-02 10:00:21 ET  live HWM: triggered but 0 shares fit (cash $21.17, risk 2.76 a share)
+2026-12-02 10:00:21 ET  live EL: triggered but 0 shares fit (cash $21.17, risk 0.97 a share)
+2026-12-02 10:00:22 ET  live UPS: price 117.05 already 0.67R past the trigger 116.67: not chased
+2026-12-02 10:00:23 ET  live HONA: triggered but 0 shares fit (cash $21.17, risk 2.42 a share)
