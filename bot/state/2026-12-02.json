@@ -46,6 +46,29 @@
         "flat_by": "15:55"
       },
       "why": "opening-range breakout at 9:50 AM, backtest 2R avg +0.28R (fired 27 of 59 sessions)"
+    },
+    {
+      "status": "placed",
+      "date": "2026-12-02",
+      "symbol": "LNG",
+      "side": "buy",
+      "kind": "entry",
+      "how": "orb",
+      "qty": "1",
+      "max_loss": 4.85,
+      "id": "72d37b07-4525-4513-85b6-f47c3b7794a7",
+      "client_order_id": "pb-orb-2026-12-02-LNG-1796223922",
+      "plan": {
+        "entry": 328.98,
+        "stop": 324.13,
+        "target": 338.68,
+        "risk_per_share": 4.85,
+        "max_loss": 4.85,
+        "setup": "orb",
+        "entry_time": "9:55 AM",
+        "flat_by": "15:55"
+      },
+      "why": "opening-range breakout at 9:55 AM, backtest 2R avg +0.29R (fired 35 of 59 sessions)"
     }
   ],
   "is_trading_day": true,
@@ -79,27 +102,9 @@
       ]
     },
     {
-      "symbol": "HWM",
-      "avg_r": 0.22,
-      "fired": 32,
-      "sessions": 59,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
       "symbol": "FTNT",
       "avg_r": 0.214,
       "fired": 32,
-      "sessions": 59,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
-      "symbol": "EL",
-      "avg_r": 0.212,
-      "fired": 34,
       "sessions": 59,
       "setups": [
         "breakout_20d"
@@ -118,15 +123,6 @@
       "symbol": "NDAQ",
       "avg_r": 0.192,
       "fired": 31,
-      "sessions": 59,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
-      "symbol": "UPS",
-      "avg_r": 0.18,
-      "fired": 38,
       "sessions": 59,
       "setups": [
         "breakout_20d"
@@ -169,15 +165,6 @@
       ]
     },
     {
-      "symbol": "HONA",
-      "avg_r": 0.122,
-      "fired": 36,
-      "sessions": 59,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
       "symbol": "APP",
       "avg_r": 0.115,
       "fired": 35,
@@ -188,5 +175,11 @@
     }
   ],
   "planned": true,
-  "cancelled_unfilled": true
+  "cancelled_unfilled": true,
+  "orb_skipped": [
+    "HWM",
+    "EL",
+    "UPS",
+    "HONA"
+  ]
 }

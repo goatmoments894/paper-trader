@@ -64,3 +64,11 @@
 2026-12-02 10:00:21 ET  live EL: triggered but 0 shares fit (cash $21.17, risk 0.97 a share)
 2026-12-02 10:00:22 ET  live UPS: price 117.05 already 0.67R past the trigger 116.67: not chased
 2026-12-02 10:00:23 ET  live HONA: triggered but 0 shares fit (cash $21.17, risk 2.42 a share)
+2026-12-02 10:05:20 ET  live LNG: TRIGGERED 9:55 AM at 327.51 (range 321.95-326.31), live 328.65 (2026-12-02T15:04:39)
+2026-12-02 10:05:20 ET  live HWM: triggered at 9:50 AM, 15 min ago: too late, not taken
+2026-12-02 10:05:20 ET  live FTNT: triggered but 0 shares fit (cash $21.17, risk 2.15 a share)
+2026-12-02 10:05:20 ET  live EL: triggered at 9:50 AM, 15 min ago: too late, not taken
+2026-12-02 10:05:21 ET  live UPS: triggered at 9:50 AM, 15 min ago: too late, not taken
+2026-12-02 10:05:22 ET  live HONA: triggered at 9:50 AM, 15 min ago: too late, not taken
+2026-12-02 10:05:22 ET  risk PASS [orb] LNG x1 limit 328.98 stop 324.13 target 338.68 max loss $4.85 
+2026-12-02 10:05:22 ET    PLACED [orb] LNG id 72d37b07-4525-4513-85b6-f47c3b7794a7 status pending_new

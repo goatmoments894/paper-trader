@@ -3,24 +3,24 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "CMG",
+      "symbol": "LNG",
       "side": "buy",
-      "qty": "16",
+      "qty": "1",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "38.65",
+      "limit_price": "328.98",
       "order_class": "bracket",
-      "take_profit_limit_price": "39.41",
-      "stop_loss_stop_price": "38.27",
-      "why": "opening-range breakout at 9:50 AM, backtest 2R avg +0.28R (fired 27 of 59 sessions)",
+      "take_profit_limit_price": "338.68",
+      "stop_loss_stop_price": "324.13",
+      "why": "opening-range breakout at 9:55 AM, backtest 2R avg +0.29R (fired 35 of 59 sessions)",
       "plan": {
-        "entry": 38.65,
-        "stop": 38.27,
-        "target": 39.41,
-        "risk_per_share": 0.38,
-        "max_loss": 6.08,
+        "entry": 328.98,
+        "stop": 324.13,
+        "target": 338.68,
+        "risk_per_share": 4.85,
+        "max_loss": 4.85,
         "setup": "orb",
-        "entry_time": "9:50 AM",
+        "entry_time": "9:55 AM",
         "flat_by": "15:55"
       }
     }

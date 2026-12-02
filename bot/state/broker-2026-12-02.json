@@ -1,7 +1,7 @@
 {
   "orders": [
     {
-      "status": "placed",
+      "status": "cancelled",
       "date": "2026-12-02",
       "symbol": "VRSN",
       "side": "buy",
@@ -22,6 +22,29 @@
         "flat_by": "15:55"
       },
       "why": "buy at the open, breakout_20d, backtest 2R avg +0.37R over 55 sessions; ref 327.66 (2026-12-01T20:59:57)"
+    },
+    {
+      "status": "placed",
+      "date": "2026-12-02",
+      "symbol": "CMG",
+      "side": "buy",
+      "kind": "entry",
+      "how": "orb",
+      "qty": "16",
+      "max_loss": 6.08,
+      "id": "f4e285ae-b642-47af-b783-b1817c4653e8",
+      "client_order_id": "pb-orb-2026-12-02-CMG-1796223022",
+      "plan": {
+        "entry": 38.65,
+        "stop": 38.27,
+        "target": 39.41,
+        "risk_per_share": 0.38,
+        "max_loss": 6.08,
+        "setup": "orb",
+        "entry_time": "9:50 AM",
+        "flat_by": "15:55"
+      },
+      "why": "opening-range breakout at 9:50 AM, backtest 2R avg +0.28R (fired 27 of 59 sessions)"
     }
   ]
 }

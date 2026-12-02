@@ -1,4 +1,9 @@
 {
-  "cash": 638.77,
-  "positions": []
+  "cash": 350.15,
+  "positions": [
+    {
+      "symbol": "CMG",
+      "qty": 16.0
+    }
+  ]
 }
