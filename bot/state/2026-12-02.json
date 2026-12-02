@@ -150,5 +150,6 @@
     "NDAQ",
     "NXPI"
   ],
-  "flat": true
+  "flat": true,
+  "reported": true
 }
