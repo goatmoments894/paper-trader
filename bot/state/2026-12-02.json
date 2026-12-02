@@ -93,15 +93,6 @@
       ]
     },
     {
-      "symbol": "NXPI",
-      "avg_r": 0.255,
-      "fired": 34,
-      "sessions": 59,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
       "symbol": "NET",
       "avg_r": 0.178,
       "fired": 33,
@@ -156,6 +147,7 @@
     "HONA",
     "FTNT",
     "PINS",
-    "NDAQ"
+    "NDAQ",
+    "NXPI"
   ]
 }
