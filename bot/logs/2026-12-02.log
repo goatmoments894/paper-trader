@@ -72,3 +72,4 @@
 2026-12-02 10:05:22 ET  live HONA: triggered at 9:50 AM, 15 min ago: too late, not taken
 2026-12-02 10:05:22 ET  risk PASS [orb] LNG x1 limit 328.98 stop 324.13 target 338.68 max loss $4.85 
 2026-12-02 10:05:22 ET    PLACED [orb] LNG id 72d37b07-4525-4513-85b6-f47c3b7794a7 status pending_new
+2026-12-02 10:10:20 ET  live FTNT: triggered but 0 shares fit (cash $21.34, risk 1.95 a share)
