@@ -102,15 +102,6 @@
       ]
     },
     {
-      "symbol": "NDAQ",
-      "avg_r": 0.192,
-      "fired": 31,
-      "sessions": 59,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
       "symbol": "NET",
       "avg_r": 0.178,
       "fired": 33,
@@ -164,6 +155,7 @@
     "UPS",
     "HONA",
     "FTNT",
-    "PINS"
+    "PINS",
+    "NDAQ"
   ]
 }
