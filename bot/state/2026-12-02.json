@@ -102,15 +102,6 @@
       ]
     },
     {
-      "symbol": "PINS",
-      "avg_r": 0.204,
-      "fired": 33,
-      "sessions": 59,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
       "symbol": "NDAQ",
       "avg_r": 0.192,
       "fired": 31,
@@ -172,6 +163,7 @@
     "EL",
     "UPS",
     "HONA",
-    "FTNT"
+    "FTNT",
+    "PINS"
   ]
 }
