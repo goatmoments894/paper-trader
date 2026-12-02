@@ -53,3 +53,8 @@
 2026-12-02 09:50:21 ET  live UPS: triggered but 0 shares fit (cash $20.37, risk 0.63 a share)
 2026-12-02 09:50:22 ET  risk PASS [orb] CMG x16 limit 38.65 stop 38.27 target 39.41 max loss $6.08 
 2026-12-02 09:50:22 ET    PLACED [orb] CMG id f4e285ae-b642-47af-b783-b1817c4653e8 status pending_new
+2026-12-02 09:55:20 ET  live LNG: triggered but 0 shares fit (cash $21.17, risk 3.87 a share)
+2026-12-02 09:55:20 ET  live HWM: triggered but 0 shares fit (cash $21.17, risk 2.40 a share)
+2026-12-02 09:55:20 ET  live EL: triggered but 0 shares fit (cash $21.17, risk 0.91 a share)
+2026-12-02 09:55:21 ET  live UPS: triggered but 0 shares fit (cash $21.17, risk 0.86 a share)
+2026-12-02 09:55:22 ET  live HONA: triggered but 0 shares fit (cash $21.17, risk 2.56 a share)
