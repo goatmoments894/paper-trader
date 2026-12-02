@@ -75,3 +75,5 @@
 2026-12-02 10:10:20 ET  live FTNT: triggered but 0 shares fit (cash $21.34, risk 1.95 a share)
 2026-12-02 10:15:20 ET  live FTNT: triggered but 0 shares fit (cash $21.34, risk 2.08 a share)
 2026-12-02 10:15:20 ET  live PINS: triggered but 0 shares fit (cash $21.34, risk 0.28 a share)
+2026-12-02 10:20:20 ET  live FTNT: triggered at 10:05 AM, 15 min ago: too late, not taken
+2026-12-02 10:20:20 ET  live PINS: triggered but 0 shares fit (cash $21.34, risk 0.27 a share)

@@ -102,15 +102,6 @@
       ]
     },
     {
-      "symbol": "FTNT",
-      "avg_r": 0.214,
-      "fired": 32,
-      "sessions": 59,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
       "symbol": "PINS",
       "avg_r": 0.204,
       "fired": 33,
@@ -180,6 +171,7 @@
     "HWM",
     "EL",
     "UPS",
-    "HONA"
+    "HONA",
+    "FTNT"
   ]
 }
