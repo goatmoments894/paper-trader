@@ -3,24 +3,24 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "PENN",
+      "symbol": "VRSN",
       "side": "buy",
       "qty": "1",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "18.35",
+      "limit_price": "328.97",
       "order_class": "bracket",
-      "take_profit_limit_price": "18.67",
-      "stop_loss_stop_price": "18.19",
-      "why": "opening-range breakout at 2:10 PM, backtest 2R avg +0.21R (fired 34 of 60 sessions)",
+      "take_profit_limit_price": "335.55",
+      "stop_loss_stop_price": "325.68",
+      "why": "buy at the open, breakout_20d, backtest 2R avg +0.37R over 55 sessions; ref 327.66 (2026-12-01T20:59:57)",
       "plan": {
-        "entry": 18.35,
-        "stop": 18.19,
-        "target": 18.67,
-        "risk_per_share": 0.16,
-        "max_loss": 0.16,
-        "setup": "orb",
-        "entry_time": "2:10 PM",
+        "entry": 328.97,
+        "stop": 325.68,
+        "target": 335.55,
+        "risk_per_share": 3.29,
+        "max_loss": 3.29,
+        "setup": "open",
+        "entry_time": "9:30 AM",
         "flat_by": "15:55"
       }
     }

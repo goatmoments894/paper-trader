@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-02",
+  "orders": [
+    {
+      "status": "placed",
+      "date": "2026-12-02",
+      "symbol": "VRSN",
+      "side": "buy",
+      "kind": "entry",
+      "how": "open",
+      "qty": "1",
+      "max_loss": 3.29,
+      "id": "4503c7fa-cd1b-4fd3-bd1f-48ab19b640a9",
+      "client_order_id": "pb-open-2026-12-02-VRSN-1796221710",
+      "plan": {
+        "entry": 328.97,
+        "stop": 325.68,
+        "target": 335.55,
+        "risk_per_share": 3.29,
+        "max_loss": 3.29,
+        "setup": "open",
+        "entry_time": "9:30 AM",
+        "flat_by": "15:55"
+      },
+      "why": "buy at the open, breakout_20d, backtest 2R avg +0.37R over 55 sessions; ref 327.66 (2026-12-01T20:59:57)"
+    }
+  ],
+  "is_trading_day": true,
+  "trading_day_checked": true,
+  "orb_watch": [
+    {
+      "symbol": "LNG",
+      "avg_r": 0.289,
+      "fired": 35,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "CMG",
+      "avg_r": 0.285,
+      "fired": 27,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "NXPI",
+      "avg_r": 0.255,
+      "fired": 34,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "HWM",
+      "avg_r": 0.22,
+      "fired": 32,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "FTNT",
+      "avg_r": 0.214,
+      "fired": 32,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "EL",
+      "avg_r": 0.212,
+      "fired": 34,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "PINS",
+      "avg_r": 0.204,
+      "fired": 33,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "NDAQ",
+      "avg_r": 0.192,
+      "fired": 31,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "UPS",
+      "avg_r": 0.18,
+      "fired": 38,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "NET",
+      "avg_r": 0.178,
+      "fired": 33,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "U",
+      "avg_r": 0.156,
+      "fired": 34,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "TECH",
+      "avg_r": 0.151,
+      "fired": 32,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "RBLX",
+      "avg_r": 0.13,
+      "fired": 36,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "HONA",
+      "avg_r": 0.122,
+      "fired": 36,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "APP",
+      "avg_r": 0.115,
+      "fired": 35,
+      "sessions": 59,
+      "setups": [
+        "breakout_20d"
+      ]
+    }
+  ],
+  "planned": true
+}

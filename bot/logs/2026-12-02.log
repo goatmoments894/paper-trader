@@ -1,0 +1,49 @@
+2026-12-02 09:26:02 ET  plan: account PA...47 (paper), cash $967.75
+2026-12-02 09:28:08 ET  scan: Daily scan, Wed 2026-12-02 09:26 ET, closes through 2026-12-01 (Yahoo spark, daily closes only). | Fetched 5,930 of 5,930 charts. 1,561 passed the liquidity filter ($5+ and 1,000,000+ shares), 7 had under 30 days; 1,554 scanned. | 393 charts matched a setup: 163 20-day closing-high breakout, 11 bull flag, 188 reclaimed the 20-day average, 30 oversold (RSI under 30), 24 oversold bounce.
+2026-12-02 09:28:08 ET  candidates (40): TSLA, META, BE, PLTR, SN, CBRS, COHR, APP, NXPI, NET, AES, TTWO, LYV, TRGP, UPS, LNG, HON, EL, LOW, VIK, PDD, FTNT, NCLH, HONA, CMG, HUT, VRSN, AKAM, ENTG, WWD, TECH, RIOT, U, PCAR, NDAQ, CHYM, HWM, PINS, ODFL, RBLX
+2026-12-02 09:28:08 ET    TSLA  open 2R +0.026R, 1R -0.036R drop | breakout 2R -0.248R (fired 35), 1R -0.137R drop
+2026-12-02 09:28:09 ET    META  open 2R -0.117R, 1R -0.119R drop | breakout 2R -0.177R (fired 30), 1R -0.146R drop
+2026-12-02 09:28:09 ET    BE    open 2R -0.186R, 1R -0.424R drop | breakout 2R -0.225R (fired 36), 1R -0.060R drop
+2026-12-02 09:28:09 ET    PLTR  open 2R -0.256R, 1R -0.153R drop | breakout 2R -0.155R (fired 31), 1R -0.088R drop
+2026-12-02 09:28:10 ET    SN    open 2R -0.265R, 1R -0.206R drop | breakout 2R +0.043R (fired 36), 1R +0.002R drop
+2026-12-02 09:28:10 ET    CBRS  open 2R -0.136R, 1R -0.322R drop | breakout 2R -0.321R (fired 36), 1R -0.281R drop
+2026-12-02 09:28:11 ET    COHR  open 2R -0.390R, 1R -0.458R drop | breakout 2R +0.013R (fired 29), 1R -0.090R drop
+2026-12-02 09:28:12 ET    APP   open 2R -0.186R, 1R -0.186R drop | breakout 2R +0.115R (fired 35), 1R +0.050R WATCH
+2026-12-02 09:28:12 ET    NXPI  open 2R +0.110R, 1R -0.017R KEEP | breakout 2R +0.255R (fired 34), 1R +0.021R WATCH
+2026-12-02 09:28:13 ET    NET   open 2R -0.289R, 1R -0.288R drop | breakout 2R +0.178R (fired 33), 1R +0.068R WATCH
+2026-12-02 09:28:13 ET    AES   open 2R +0.022R, 1R +0.022R drop | breakout 2R -0.290R (fired 22), 1R -0.199R drop
+2026-12-02 09:28:14 ET    TTWO  open 2R -0.207R, 1R -0.249R drop | breakout 2R +0.107R (fired 33), 1R +0.173R WATCH
+2026-12-02 09:28:14 ET    LYV   open 2R +0.092R, 1R +0.078R KEEP | breakout 2R -0.210R (fired 39), 1R -0.180R drop
+2026-12-02 09:28:15 ET    TRGP  open 2R -0.119R, 1R +0.021R drop | breakout 2R -0.073R (fired 34), 1R -0.055R drop
+2026-12-02 09:28:16 ET    UPS   open 2R -0.091R, 1R -0.147R drop | breakout 2R +0.180R (fired 38), 1R -0.008R WATCH
+2026-12-02 09:28:16 ET    LNG   open 2R +0.145R, 1R +0.128R KEEP | breakout 2R +0.289R (fired 35), 1R +0.066R WATCH
+2026-12-02 09:28:17 ET    HON   open 2R -0.127R, 1R -0.214R drop | breakout 2R -0.016R (fired 34), 1R -0.140R drop
+2026-12-02 09:28:17 ET    EL    open 2R -0.053R, 1R +0.060R drop | breakout 2R +0.212R (fired 34), 1R +0.182R WATCH
+2026-12-02 09:28:18 ET    LOW   open 2R +0.034R, 1R -0.147R drop | breakout 2R +0.096R (fired 30), 1R +0.002R WATCH
+2026-12-02 09:28:18 ET    VIK   open 2R -0.187R, 1R +0.000R drop | breakout 2R -0.050R (fired 34), 1R -0.096R drop
+2026-12-02 09:28:19 ET    PDD   open 2R -0.080R, 1R -0.161R drop | breakout 2R -0.017R (fired 27), 1R +0.032R drop
+2026-12-02 09:28:19 ET    FTNT  open 2R +0.100R, 1R -0.051R drop | breakout 2R +0.214R (fired 32), 1R +0.076R WATCH
+2026-12-02 09:28:20 ET    NCLH  open 2R -0.154R, 1R -0.119R drop | breakout 2R -0.022R (fired 38), 1R +0.064R drop
+2026-12-02 09:28:20 ET    HONA  open 2R +0.035R, 1R +0.119R drop | breakout 2R +0.122R (fired 36), 1R -0.021R WATCH
+2026-12-02 09:28:21 ET    CMG   open 2R -0.150R, 1R -0.175R drop | breakout 2R +0.285R (fired 27), 1R +0.134R WATCH
+2026-12-02 09:28:21 ET    HUT   open 2R -0.441R, 1R -0.559R drop | breakout 2R +0.016R (fired 28), 1R -0.133R drop
+2026-12-02 09:28:22 ET    VRSN  open 2R +0.375R, 1R +0.331R KEEP | breakout 2R +0.021R (fired 43), 1R +0.071R drop
+2026-12-02 09:28:23 ET    AKAM  open 2R -0.045R, 1R -0.220R drop | breakout 2R +0.086R (fired 34), 1R -0.022R WATCH
+2026-12-02 09:28:23 ET    ENTG  open 2R -0.212R, 1R -0.356R drop | breakout 2R -0.267R (fired 38), 1R -0.276R drop
+2026-12-02 09:28:23 ET    WWD   open 2R -0.076R, 1R -0.071R drop | breakout 2R +0.027R (fired 38), 1R -0.050R drop
+2026-12-02 09:28:24 ET    TECH  open 2R +0.008R, 1R +0.008R drop | breakout 2R +0.151R (fired 32), 1R +0.020R WATCH
+2026-12-02 09:28:25 ET    RIOT  open 2R -0.237R, 1R -0.288R drop | breakout 2R -0.006R (fired 32), 1R +0.045R drop
+2026-12-02 09:28:25 ET    U     open 2R -0.194R, 1R -0.153R drop | breakout 2R +0.156R (fired 34), 1R +0.152R WATCH
+2026-12-02 09:28:26 ET    PCAR  open 2R -0.333R, 1R -0.169R drop | breakout 2R -0.031R (fired 29), 1R +0.048R drop
+2026-12-02 09:28:26 ET    NDAQ  open 2R +0.040R, 1R +0.060R drop | breakout 2R +0.192R (fired 31), 1R +0.151R WATCH
+2026-12-02 09:28:27 ET    CHYM  open 2R -0.102R, 1R -0.017R drop | breakout 2R -0.048R (fired 29), 1R +0.140R drop
+2026-12-02 09:28:27 ET    HWM   open 2R -0.092R, 1R -0.119R drop | breakout 2R +0.220R (fired 32), 1R +0.153R WATCH
+2026-12-02 09:28:28 ET    PINS  open 2R +0.003R, 1R -0.119R drop | breakout 2R +0.204R (fired 33), 1R +0.146R WATCH
+2026-12-02 09:28:29 ET    ODFL  open 2R -0.092R, 1R +0.012R drop | breakout 2R -0.046R (fired 35), 1R -0.012R drop
+2026-12-02 09:28:29 ET    RBLX  open 2R -0.055R, 1R -0.119R drop | breakout 2R +0.130R (fired 36), 1R +0.102R WATCH
+2026-12-02 09:28:30 ET  intraday watchlist: LNG (+0.29R), CMG (+0.28R), NXPI (+0.26R), HWM (+0.22R), FTNT (+0.21R), EL (+0.21R), PINS (+0.20R), NDAQ (+0.19R), UPS (+0.18R), NET (+0.18R), U (+0.16R), TECH (+0.15R), RBLX (+0.13R), HONA (+0.12R), APP (+0.12R)
+2026-12-02 09:28:30 ET    LNG: 0 shares fit (cash left $154.90)
+2026-12-02 09:28:30 ET    NXPI: 0 shares fit (cash left $154.90)
+2026-12-02 09:28:30 ET    LYV: 0 shares fit (cash left $154.90)
+2026-12-02 09:28:30 ET  risk PASS [open] VRSN x1 limit 328.97 stop 325.68 target 335.55 max loss $3.29 
+2026-12-02 09:28:30 ET    PLACED [open] VRSN id 4503c7fa-cd1b-4fd3-bd1f-48ab19b640a9 status pending_new
