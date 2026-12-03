@@ -74,15 +74,6 @@
       ]
     },
     {
-      "symbol": "ZS",
-      "avg_r": 0.074,
-      "fired": 34,
-      "sessions": 58,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
       "symbol": "PCG",
       "avg_r": 0.062,
       "fired": 34,
@@ -100,6 +91,7 @@
     "QNT",
     "PINS",
     "PANW",
-    "FTNT"
+    "FTNT",
+    "ZS"
   ]
 }
