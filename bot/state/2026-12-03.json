@@ -116,5 +116,6 @@
     "PANW",
     "FTNT",
     "ZS"
-  ]
+  ],
+  "flat": true
 }
