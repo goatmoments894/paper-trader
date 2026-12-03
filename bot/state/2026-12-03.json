@@ -56,15 +56,6 @@
       ]
     },
     {
-      "symbol": "PINS",
-      "avg_r": 0.169,
-      "fired": 34,
-      "sessions": 58,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
       "symbol": "FTNT",
       "avg_r": 0.156,
       "fired": 31,
@@ -86,15 +77,6 @@
       "symbol": "GEN",
       "avg_r": 0.129,
       "fired": 32,
-      "sessions": 58,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
-      "symbol": "PANW",
-      "avg_r": 0.108,
-      "fired": 31,
       "sessions": 58,
       "setups": [
         "breakout_20d"
@@ -124,6 +106,8 @@
   "orb_skipped": [
     "GMAB",
     "TENB",
-    "QNT"
+    "QNT",
+    "PINS",
+    "PANW"
   ]
 }
