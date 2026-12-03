@@ -56,15 +56,6 @@
       ]
     },
     {
-      "symbol": "FTNT",
-      "avg_r": 0.156,
-      "fired": 31,
-      "sessions": 58,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
       "symbol": "BB",
       "avg_r": 0.151,
       "fired": 33,
@@ -108,6 +99,7 @@
     "TENB",
     "QNT",
     "PINS",
-    "PANW"
+    "PANW",
+    "FTNT"
   ]
 }
