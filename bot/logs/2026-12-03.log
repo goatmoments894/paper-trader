@@ -33,3 +33,6 @@
 2026-12-03 10:16:46 ET  risk PASS [orb] KMI x28 limit 33.62 stop 33.39 target 34.08 max loss $6.44 
 2026-12-03 10:16:46 ET    PLACED [orb] KMI id b59cfae7-5a9d-439b-8227-1115e852313e status pending_new
 2026-12-03 10:25:21 ET  live QNT: triggered but 0 shares fit (cash $16.77, risk 3.77 a share)
+2026-12-03 10:30:21 ET  live PINS: triggered but 0 shares fit (cash $16.77, risk 0.26 a share)
+2026-12-03 10:30:21 ET  live PANW: triggered but 0 shares fit (cash $16.77, risk 12.02 a share)
+2026-12-03 10:30:21 ET  live QNT: triggered but 0 shares fit (cash $16.77, risk 4.75 a share)
