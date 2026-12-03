@@ -52,3 +52,6 @@
 2026-12-03 10:55:20 ET  live FTNT: triggered at 10:40 AM, 15 min ago: too late, not taken
 2026-12-03 10:55:21 ET  live ZS: triggered but 0 shares fit (cash $16.77, risk 9.29 a share)
 2026-12-03 11:00:20 ET  live ZS: triggered at 10:45 AM, 15 min ago: too late, not taken
+2026-12-03 11:05:20 ET  live MP: TRIGGERED 11:05 AM at 41.78 (range 40.52-41.62), live 41.79 (2026-12-03T16:03:56)
+2026-12-03 11:05:21 ET  risk PASS [orb] MP x22 limit 41.83 stop 41.07 target 43.35 max loss $16.72 
+2026-12-03 11:05:21 ET    PLACED [orb] MP id eec1d4e1-faf7-4c78-aa95-b916e591c8e7 status pending_new

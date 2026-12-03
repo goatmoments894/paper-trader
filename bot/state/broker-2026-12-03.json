@@ -1,3 +1,27 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "status": "placed",
+      "date": "2026-12-03",
+      "symbol": "KMI",
+      "side": "buy",
+      "kind": "entry",
+      "how": "orb",
+      "qty": "28",
+      "max_loss": 6.44,
+      "id": "b59cfae7-5a9d-439b-8227-1115e852313e",
+      "client_order_id": "pb-orb-2026-12-03-KMI-1796311006",
+      "plan": {
+        "entry": 33.62,
+        "stop": 33.39,
+        "target": 34.08,
+        "risk_per_share": 0.23,
+        "max_loss": 6.44,
+        "setup": "orb",
+        "entry_time": "10:05 AM",
+        "flat_by": "15:55"
+      },
+      "why": "opening-range breakout at 10:05 AM, backtest 2R avg +0.22R (fired 30 of 58 sessions)"
+    }
+  ]
 }

@@ -1,43 +1,43 @@
 {
   "date": "2026-12-03",
-  "now_new_york": "2026-12-03 10:16",
+  "now_new_york": "2026-12-03 11:05",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "KMI",
+      "symbol": "MP",
       "side": "buy",
       "kind": "entry",
-      "amount": "28 shares",
-      "value_usd": 941.36,
-      "entry_ref": 33.62,
+      "amount": "22 shares",
+      "value_usd": 920.26,
+      "entry_ref": 41.83,
       "entry_ref_from": "limit",
-      "stop": 33.39,
-      "target": 34.08,
-      "risk_per_share": 0.23,
-      "max_loss": 6.44,
+      "stop": 41.07,
+      "target": 43.35,
+      "risk_per_share": 0.76,
+      "max_loss": 16.72,
       "reward_risk": 2.0,
-      "fingerprint": "d5ac07db7e7e311b",
+      "fingerprint": "95c29e888228ae67",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 33.62 (the limit price), stop 33.39, target 34.08: risk 0.23 a share",
-        "max loss $6.44 (limit $28.72), reward:risk 2.00 (min 1)",
-        "today before this: 0 of 8 trades, $0 of $95.73 daily loss"
+        "entry 41.83 (the limit price), stop 41.07, target 43.35: risk 0.76 a share",
+        "max loss $16.72 (limit $28.72), reward:risk 2.00 (min 1)",
+        "today before this: 1 of 8 trades, $6.44 of $95.73 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 15.93,
+  "cash_after": 31.43,
   "today": {
-    "orders_placed": 0,
-    "entries_placed": 0,
-    "loss_at_risk": 0.0,
+    "orders_placed": 1,
+    "entries_placed": 1,
+    "loss_at_risk": 6.44,
     "day_trades_5d": null
   },
-  "checked_at": "2026-12-03T15:16:46Z",
+  "checked_at": "2026-12-03T16:05:21Z",
   "orders_file": "/home/runner/work/paper-trader/paper-trader/trader/orders.json"
 }

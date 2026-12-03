@@ -23,6 +23,29 @@
         "flat_by": "15:55"
       },
       "why": "opening-range breakout at 10:05 AM, backtest 2R avg +0.22R (fired 30 of 58 sessions)"
+    },
+    {
+      "status": "placed",
+      "date": "2026-12-03",
+      "symbol": "MP",
+      "side": "buy",
+      "kind": "entry",
+      "how": "orb",
+      "qty": "22",
+      "max_loss": 16.72,
+      "id": "eec1d4e1-faf7-4c78-aa95-b916e591c8e7",
+      "client_order_id": "pb-orb-2026-12-03-MP-1796313921",
+      "plan": {
+        "entry": 41.83,
+        "stop": 41.07,
+        "target": 43.35,
+        "risk_per_share": 0.76,
+        "max_loss": 16.72,
+        "setup": "orb",
+        "entry_time": "11:05 AM",
+        "flat_by": "15:55"
+      },
+      "why": "opening-range breakout at 11:05 AM, backtest 2R avg +0.41R (fired 25 of 58 sessions)"
     }
   ],
   "is_trading_day": true,
