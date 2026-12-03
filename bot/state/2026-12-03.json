@@ -101,15 +101,6 @@
       ]
     },
     {
-      "symbol": "QNT",
-      "avg_r": 0.093,
-      "fired": 33,
-      "sessions": 58,
-      "setups": [
-        "breakout_20d"
-      ]
-    },
-    {
       "symbol": "ZS",
       "avg_r": 0.074,
       "fired": 34,
@@ -132,6 +123,7 @@
   "cancelled_unfilled": true,
   "orb_skipped": [
     "GMAB",
-    "TENB"
+    "TENB",
+    "QNT"
   ]
 }
