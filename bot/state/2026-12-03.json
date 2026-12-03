@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-03",
+  "orders": [
+    {
+      "status": "placed",
+      "date": "2026-12-03",
+      "symbol": "KMI",
+      "side": "buy",
+      "kind": "entry",
+      "how": "orb",
+      "qty": "28",
+      "max_loss": 6.44,
+      "id": "b59cfae7-5a9d-439b-8227-1115e852313e",
+      "client_order_id": "pb-orb-2026-12-03-KMI-1796311006",
+      "plan": {
+        "entry": 33.62,
+        "stop": 33.39,
+        "target": 34.08,
+        "risk_per_share": 0.23,
+        "max_loss": 6.44,
+        "setup": "orb",
+        "entry_time": "10:05 AM",
+        "flat_by": "15:55"
+      },
+      "why": "opening-range breakout at 10:05 AM, backtest 2R avg +0.22R (fired 30 of 58 sessions)"
+    }
+  ],
+  "is_trading_day": true,
+  "trading_day_checked": true,
+  "orb_watch": [
+    {
+      "symbol": "MP",
+      "avg_r": 0.409,
+      "fired": 25,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "KMI",
+      "avg_r": 0.222,
+      "fired": 30,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "TME",
+      "avg_r": 0.185,
+      "fired": 29,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "PINS",
+      "avg_r": 0.169,
+      "fired": 34,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "FTNT",
+      "avg_r": 0.156,
+      "fired": 31,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "BB",
+      "avg_r": 0.151,
+      "fired": 33,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "GEN",
+      "avg_r": 0.129,
+      "fired": 32,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "PANW",
+      "avg_r": 0.108,
+      "fired": 31,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "QNT",
+      "avg_r": 0.093,
+      "fired": 33,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "ZS",
+      "avg_r": 0.074,
+      "fired": 34,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "PCG",
+      "avg_r": 0.062,
+      "fired": 34,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    }
+  ],
+  "planned": true,
+  "cancelled_unfilled": true,
+  "orb_skipped": [
+    "GMAB",
+    "TENB"
+  ]
+}

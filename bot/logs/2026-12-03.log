@@ -1,0 +1,34 @@
+2026-12-03 10:14:27 ET  plan: account PA...47 (paper), cash $957.29
+2026-12-03 10:16:31 ET  scan: Daily scan, Thu 2026-12-03 10:14 ET, closes through 2026-12-02 (Yahoo spark, daily closes only). | Fetched 5,930 of 5,930 charts. 273 passed the liquidity filter ($5+ and 1,000,000+ shares), 7 had under 30 days; 266 scanned. | 62 charts matched a setup: 35 20-day closing-high breakout, 2 bull flag, 19 reclaimed the 20-day average, 6 oversold (RSI under 30).
+2026-12-03 10:16:31 ET  candidates (24): TSLA, PANW, ZS, PLTR, PG, FTNT, CBRS, RKT, QNT, HUT, BB, RIOT, VZ, GMAB, KMI, TENB, ARQQ, MP, GEN, PINS, PCG, SAIL, NCLH, TME
+2026-12-03 10:16:32 ET    TSLA  open 2R -0.022R, 1R -0.088R drop | breakout 2R -0.253R (fired 35), 1R -0.137R drop
+2026-12-03 10:16:32 ET    PANW  open 2R -0.017R, 1R -0.207R drop | breakout 2R +0.108R (fired 31), 1R +0.039R WATCH
+2026-12-03 10:16:33 ET    ZS    open 2R -0.121R, 1R -0.172R drop | breakout 2R +0.074R (fired 34), 1R -0.022R WATCH
+2026-12-03 10:16:33 ET    PLTR  open 2R -0.191R, 1R -0.138R drop | breakout 2R -0.155R (fired 31), 1R -0.088R drop
+2026-12-03 10:16:34 ET    PG    open 2R +0.164R, 1R +0.177R KEEP | breakout 2R -0.256R (fired 39), 1R -0.141R drop
+2026-12-03 10:16:34 ET    FTNT  open 2R +0.067R, 1R -0.034R KEEP | breakout 2R +0.156R (fired 31), 1R +0.047R WATCH
+2026-12-03 10:16:35 ET    CBRS  open 2R -0.172R, 1R -0.345R drop | breakout 2R -0.321R (fired 36), 1R -0.281R drop
+2026-12-03 10:16:35 ET    RKT   open 2R +0.011R, 1R -0.138R drop | breakout 2R -0.139R (fired 33), 1R -0.135R drop
+2026-12-03 10:16:36 ET    QNT   open 2R -0.003R, 1R -0.207R drop | breakout 2R +0.093R (fired 33), 1R +0.010R WATCH
+2026-12-03 10:16:36 ET    HUT   open 2R -0.483R, 1R -0.586R drop | breakout 2R +0.004R (fired 28), 1R -0.133R drop
+2026-12-03 10:16:37 ET    BB    open 2R -0.040R, 1R -0.103R drop | breakout 2R +0.151R (fired 33), 1R -0.007R WATCH
+2026-12-03 10:16:37 ET    RIOT  open 2R -0.224R, 1R -0.276R drop | breakout 2R -0.038R (fired 32), 1R +0.045R drop
+2026-12-03 10:16:38 ET    VZ    open 2R -0.007R, 1R +0.050R drop | breakout 2R -0.097R (fired 35), 1R -0.004R drop
+2026-12-03 10:16:38 ET    GMAB  open 2R +0.209R, 1R +0.188R KEEP | breakout 2R +0.326R (fired 36), 1R +0.159R WATCH
+2026-12-03 10:16:39 ET    KMI   open 2R -0.024R, 1R -0.116R drop | breakout 2R +0.222R (fired 30), 1R +0.247R WATCH
+2026-12-03 10:16:40 ET    TENB  open 2R +0.397R, 1R +0.207R KEEP | breakout 2R +0.163R (fired 32), 1R -0.006R WATCH
+2026-12-03 10:16:40 ET    ARQQ  open 2R -0.100R, 1R -0.300R drop | breakout 2R +0.849R (fired 9), 1R +0.333R drop
+2026-12-03 10:16:40 ET    MP    open 2R +0.138R, 1R -0.172R drop | breakout 2R +0.409R (fired 25), 1R +0.422R WATCH
+2026-12-03 10:16:41 ET    GEN   open 2R +0.251R, 1R +0.203R KEEP | breakout 2R +0.129R (fired 32), 1R +0.051R WATCH
+2026-12-03 10:16:41 ET    PINS  open 2R +0.021R, 1R -0.138R drop | breakout 2R +0.169R (fired 34), 1R +0.113R WATCH
+2026-12-03 10:16:42 ET    PCG   open 2R -0.168R, 1R -0.140R drop | breakout 2R +0.062R (fired 34), 1R +0.002R WATCH
+2026-12-03 10:16:42 ET    SAIL  open 2R -0.121R, 1R -0.138R drop | breakout 2R -0.007R (fired 36), 1R -0.048R drop
+2026-12-03 10:16:43 ET    NCLH  open 2R -0.139R, 1R -0.103R drop | breakout 2R -0.036R (fired 39), 1R +0.048R drop
+2026-12-03 10:16:43 ET    TME   open 2R +0.123R, 1R +0.075R KEEP | breakout 2R +0.185R (fired 29), 1R +0.146R WATCH
+2026-12-03 10:16:44 ET  intraday watchlist: MP (+0.41R), GMAB (+0.33R), KMI (+0.22R), TME (+0.18R), PINS (+0.17R), TENB (+0.16R), FTNT (+0.16R), BB (+0.15R), GEN (+0.13R), PANW (+0.11R), QNT (+0.09R), ZS (+0.07R), PCG (+0.06R)
+2026-12-03 10:16:44 ET  plan: no open trade today
+2026-12-03 10:16:44 ET  live GMAB: triggered at 10:00 AM, 17 min ago: too late, not taken
+2026-12-03 10:16:45 ET  live KMI: TRIGGERED 10:05 AM at 33.65 (range 33.20-33.58), live 33.59 (2026-12-03T15:16:42)
+2026-12-03 10:16:45 ET  live TENB: triggered at 10:00 AM, 17 min ago: too late, not taken
+2026-12-03 10:16:46 ET  risk PASS [orb] KMI x28 limit 33.62 stop 33.39 target 34.08 max loss $6.44 
+2026-12-03 10:16:46 ET    PLACED [orb] KMI id b59cfae7-5a9d-439b-8227-1115e852313e status pending_new

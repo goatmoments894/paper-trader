@@ -1,45 +1,43 @@
 {
-  "date": "2026-12-02",
-  "now_new_york": "2026-12-02 10:05",
+  "date": "2026-12-03",
+  "now_new_york": "2026-12-03 10:16",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "LNG",
+      "symbol": "KMI",
       "side": "buy",
       "kind": "entry",
-      "amount": "1 shares",
-      "value_usd": 328.98,
-      "entry_ref": 328.98,
+      "amount": "28 shares",
+      "value_usd": 941.36,
+      "entry_ref": 33.62,
       "entry_ref_from": "limit",
-      "stop": 324.13,
-      "target": 338.68,
-      "risk_per_share": 4.85,
-      "max_loss": 4.85,
+      "stop": 33.39,
+      "target": 34.08,
+      "risk_per_share": 0.23,
+      "max_loss": 6.44,
       "reward_risk": 2.0,
-      "fingerprint": "4d61d9101e25b8e8",
+      "fingerprint": "d5ac07db7e7e311b",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 328.98 (the limit price), stop 324.13, target 338.68: risk 4.85 a share",
-        "max loss $4.85 (limit $29.03), reward:risk 2.00 (min 1)",
-        "today before this: 1 of 8 trades, $6.08 of $96.78 daily loss"
+        "entry 33.62 (the limit price), stop 33.39, target 34.08: risk 0.23 a share",
+        "max loss $6.44 (limit $28.72), reward:risk 2.00 (min 1)",
+        "today before this: 0 of 8 trades, $0 of $95.73 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
-  "warnings": [
-    "no price for CMG: valued at its cost basis $0"
-  ],
-  "cash_after": 21.17,
+  "warnings": [],
+  "cash_after": 15.93,
   "today": {
-    "orders_placed": 1,
-    "entries_placed": 1,
-    "loss_at_risk": 6.08,
+    "orders_placed": 0,
+    "entries_placed": 0,
+    "loss_at_risk": 0.0,
     "day_trades_5d": null
   },
-  "checked_at": "2026-12-02T15:05:22Z",
+  "checked_at": "2026-12-03T15:16:46Z",
   "orders_file": "/home/runner/work/paper-trader/paper-trader/trader/orders.json"
 }

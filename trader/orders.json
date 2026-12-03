@@ -3,24 +3,24 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "LNG",
+      "symbol": "KMI",
       "side": "buy",
-      "qty": "1",
+      "qty": "28",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "328.98",
+      "limit_price": "33.62",
       "order_class": "bracket",
-      "take_profit_limit_price": "338.68",
-      "stop_loss_stop_price": "324.13",
-      "why": "opening-range breakout at 9:55 AM, backtest 2R avg +0.29R (fired 35 of 59 sessions)",
+      "take_profit_limit_price": "34.08",
+      "stop_loss_stop_price": "33.39",
+      "why": "opening-range breakout at 10:05 AM, backtest 2R avg +0.22R (fired 30 of 58 sessions)",
       "plan": {
-        "entry": 328.98,
-        "stop": 324.13,
-        "target": 338.68,
-        "risk_per_share": 4.85,
-        "max_loss": 4.85,
+        "entry": 33.62,
+        "stop": 33.39,
+        "target": 34.08,
+        "risk_per_share": 0.23,
+        "max_loss": 6.44,
         "setup": "orb",
-        "entry_time": "9:55 AM",
+        "entry_time": "10:05 AM",
         "flat_by": "15:55"
       }
     }
