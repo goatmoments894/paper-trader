@@ -55,3 +55,5 @@
 2026-12-15 09:50:21 ET  live FOXA: TRIGGERED 9:50 AM at 71.22 (range 69.73-70.85), live 71.13 (2026-12-15T14:50:19)
 2026-12-15 09:50:22 ET  risk PASS [orb] FOXA x13 limit 71.20 stop 70.29 target 73.02 max loss $11.83 
 2026-12-15 09:50:23 ET    PLACED [orb] FOXA id 12fd58e2-f389-4ea7-9bf0-cd3274033209 status pending_new
+2026-12-15 10:10:21 ET  live TKO: triggered but 0 shares fit (cash $4.57, risk 1.25 a share)
+2026-12-15 10:10:22 ET  live VNO: triggered but 0 shares fit (cash $4.57, risk 0.19 a share)
