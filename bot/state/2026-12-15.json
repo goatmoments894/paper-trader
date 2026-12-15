@@ -299,5 +299,7 @@
   "cancelled_unfilled": true,
   "orb_skipped": [
     "SNY"
-  ]
+  ],
+  "flat": true,
+  "reported": true
 }
