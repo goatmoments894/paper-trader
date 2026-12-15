@@ -177,15 +177,6 @@
       ]
     },
     {
-      "symbol": "SNY",
-      "avg_r": 0.374,
-      "fired": 37,
-      "sessions": 59,
-      "setups": [
-        "bull_flag"
-      ]
-    },
-    {
       "symbol": "HWM",
       "avg_r": 0.369,
       "fired": 34,
@@ -305,5 +296,8 @@
     }
   ],
   "planned": true,
-  "cancelled_unfilled": true
+  "cancelled_unfilled": true,
+  "orb_skipped": [
+    "SNY"
+  ]
 }
