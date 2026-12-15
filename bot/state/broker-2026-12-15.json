@@ -68,6 +68,29 @@
         "flat_by": "15:55"
       },
       "why": "buy at the open, bull_flag, backtest 2R avg +0.15R over 59 sessions; ref 10.51 (2026-12-14T20:59:56)"
+    },
+    {
+      "status": "placed",
+      "date": "2026-12-15",
+      "symbol": "FOXA",
+      "side": "buy",
+      "kind": "entry",
+      "how": "orb",
+      "qty": "13",
+      "max_loss": 11.83,
+      "id": "12fd58e2-f389-4ea7-9bf0-cd3274033209",
+      "client_order_id": "pb-orb-2026-12-15-FOXA-1797346223",
+      "plan": {
+        "entry": 71.2,
+        "stop": 70.29,
+        "target": 73.02,
+        "risk_per_share": 0.91,
+        "max_loss": 11.83,
+        "setup": "orb",
+        "entry_time": "9:50 AM",
+        "flat_by": "15:55"
+      },
+      "why": "opening-range breakout at 9:50 AM, backtest 2R avg +0.23R (fired 34 of 59 sessions)"
     }
   ]
 }

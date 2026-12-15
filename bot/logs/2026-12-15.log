@@ -57,3 +57,9 @@
 2026-12-15 09:50:23 ET    PLACED [orb] FOXA id 12fd58e2-f389-4ea7-9bf0-cd3274033209 status pending_new
 2026-12-15 10:10:21 ET  live TKO: triggered but 0 shares fit (cash $4.57, risk 1.25 a share)
 2026-12-15 10:10:22 ET  live VNO: triggered but 0 shares fit (cash $4.57, risk 0.19 a share)
+2026-12-15 10:15:22 ET  live TKO: TRIGGERED 10:05 AM at 219.24 (range 216.97-219.17), live 218.02 (2026-12-15T15:14:41)
+2026-12-15 10:15:23 ET  live VNO: TRIGGERED 10:10 AM at 36.63 (range 36.30-36.60), live 36.52 (2026-12-15T15:14:47)
+2026-12-15 10:15:24 ET  risk PASS [orb] TKO x4 limit 218.24 stop 218.07 target 218.58 max loss $0.68 
+2026-12-15 10:15:25 ET    PLACED [orb] TKO id e9edba78-cf4d-45ef-a20c-207a4f096926 status pending_new
+2026-12-15 10:15:25 ET  risk PASS [orb] VNO x1 limit 36.56 stop 36.45 target 36.78 max loss $0.11 
+2026-12-15 10:15:25 ET    PLACED [orb] VNO id 86e84b36-3544-4ac1-8796-0b591d0c154d status pending_new
