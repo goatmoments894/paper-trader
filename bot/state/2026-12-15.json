@@ -138,6 +138,29 @@
         "flat_by": "15:55"
       },
       "why": "opening-range breakout at 10:10 AM, backtest 2R avg +0.15R (fired 30 of 59 sessions)"
+    },
+    {
+      "status": "placed",
+      "date": "2026-12-15",
+      "symbol": "MMED",
+      "side": "buy",
+      "kind": "entry",
+      "how": "orb",
+      "qty": "44",
+      "max_loss": 8.8,
+      "id": "2f7b875d-a85b-42d7-9903-47adec67fe48",
+      "client_order_id": "pb-orb-2026-12-15-MMED-1797349522",
+      "plan": {
+        "entry": 20.44,
+        "stop": 20.24,
+        "target": 20.84,
+        "risk_per_share": 0.2,
+        "max_loss": 8.8,
+        "setup": "orb",
+        "entry_time": "10:45 AM",
+        "flat_by": "15:55"
+      },
+      "why": "opening-range breakout at 10:45 AM, backtest 2R avg +0.39R (fired 29 of 59 sessions)"
     }
   ],
   "is_trading_day": true,

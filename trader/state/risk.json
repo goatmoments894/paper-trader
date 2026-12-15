@@ -1,69 +1,45 @@
 {
   "date": "2026-12-15",
-  "now_new_york": "2026-12-15 10:15",
+  "now_new_york": "2026-12-15 10:45",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "TKO",
+      "symbol": "MMED",
       "side": "buy",
       "kind": "entry",
-      "amount": "4 shares",
-      "value_usd": 872.96,
-      "entry_ref": 218.24,
+      "amount": "44 shares",
+      "value_usd": 899.36,
+      "entry_ref": 20.44,
       "entry_ref_from": "limit",
-      "stop": 218.07,
-      "target": 218.58,
-      "risk_per_share": 0.17,
-      "max_loss": 0.68,
+      "stop": 20.24,
+      "target": 20.84,
+      "risk_per_share": 0.2,
+      "max_loss": 8.8,
       "reward_risk": 2.0,
-      "fingerprint": "5b79d458df1669af",
+      "fingerprint": "510d939d66189cd8",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 218.24 (the limit price), stop 218.07, target 218.58: risk 0.17 a share",
-        "max loss $0.68 (limit $28.32), reward:risk 2.00 (min 1)",
-        "today before this: 4 of 8 trades, $16.52 of $94.42 daily loss"
-      ]
-    },
-    {
-      "index": 2,
-      "symbol": "VNO",
-      "side": "buy",
-      "kind": "entry",
-      "amount": "1 shares",
-      "value_usd": 36.56,
-      "entry_ref": 36.56,
-      "entry_ref_from": "limit",
-      "stop": 36.45,
-      "target": 36.78,
-      "risk_per_share": 0.11,
-      "max_loss": 0.11,
-      "reward_risk": 2.0,
-      "fingerprint": "a180b4512938e6bc",
-      "verdict": "PASS",
-      "reasons": [],
-      "warnings": [],
-      "info": [
-        "entry 36.56 (the limit price), stop 36.45, target 36.78: risk 0.11 a share",
-        "max loss $0.11 (limit $28.32), reward:risk 2.00 (min 1)",
-        "today before this: 5 of 8 trades, $17.20 of $94.42 daily loss"
+        "entry 20.44 (the limit price), stop 20.24, target 20.84: risk 0.20 a share",
+        "max loss $8.80 (limit $28.32), reward:risk 2.00 (min 1)",
+        "today before this: 6 of 8 trades, $17.31 of $94.42 daily loss"
       ]
     }
   ],
-  "pass": 2,
+  "pass": 1,
   "block": 0,
   "warnings": [
     "no price for TME: valued at its cost basis $0"
   ],
-  "cash_after": 7.52,
+  "cash_after": 16.34,
   "today": {
-    "orders_placed": 4,
-    "entries_placed": 4,
-    "loss_at_risk": 16.52,
+    "orders_placed": 6,
+    "entries_placed": 6,
+    "loss_at_risk": 17.31,
     "day_trades_5d": null
   },
-  "checked_at": "2026-12-15T15:15:24Z",
+  "checked_at": "2026-12-15T15:45:22Z",
   "orders_file": "/home/runner/work/paper-trader/paper-trader/trader/orders.json"
 }

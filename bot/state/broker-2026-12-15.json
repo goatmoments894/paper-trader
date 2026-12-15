@@ -91,6 +91,52 @@
         "flat_by": "15:55"
       },
       "why": "opening-range breakout at 9:50 AM, backtest 2R avg +0.23R (fired 34 of 59 sessions)"
+    },
+    {
+      "status": "placed",
+      "date": "2026-12-15",
+      "symbol": "TKO",
+      "side": "buy",
+      "kind": "entry",
+      "how": "orb",
+      "qty": "4",
+      "max_loss": 0.68,
+      "id": "e9edba78-cf4d-45ef-a20c-207a4f096926",
+      "client_order_id": "pb-orb-2026-12-15-TKO-1797347724",
+      "plan": {
+        "entry": 218.24,
+        "stop": 218.07,
+        "target": 218.58,
+        "risk_per_share": 0.17,
+        "max_loss": 0.68,
+        "setup": "orb",
+        "entry_time": "10:05 AM",
+        "flat_by": "15:55"
+      },
+      "why": "opening-range breakout at 10:05 AM, backtest 2R avg +0.27R (fired 39 of 59 sessions)"
+    },
+    {
+      "status": "placed",
+      "date": "2026-12-15",
+      "symbol": "VNO",
+      "side": "buy",
+      "kind": "entry",
+      "how": "orb",
+      "qty": "1",
+      "max_loss": 0.11,
+      "id": "86e84b36-3544-4ac1-8796-0b591d0c154d",
+      "client_order_id": "pb-orb-2026-12-15-VNO-1797347725",
+      "plan": {
+        "entry": 36.56,
+        "stop": 36.45,
+        "target": 36.78,
+        "risk_per_share": 0.11,
+        "max_loss": 0.11,
+        "setup": "orb",
+        "entry_time": "10:10 AM",
+        "flat_by": "15:55"
+      },
+      "why": "opening-range breakout at 10:10 AM, backtest 2R avg +0.15R (fired 30 of 59 sessions)"
     }
   ]
 }

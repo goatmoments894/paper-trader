@@ -63,3 +63,7 @@
 2026-12-15 10:15:25 ET    PLACED [orb] TKO id e9edba78-cf4d-45ef-a20c-207a4f096926 status pending_new
 2026-12-15 10:15:25 ET  risk PASS [orb] VNO x1 limit 36.56 stop 36.45 target 36.78 max loss $0.11 
 2026-12-15 10:15:25 ET    PLACED [orb] VNO id 86e84b36-3544-4ac1-8796-0b591d0c154d status pending_new
+2026-12-15 10:45:20 ET  live MMED: TRIGGERED 10:45 AM at 20.42 (range 20.09-20.40), live 20.41 (2026-12-15T15:44:13)
+2026-12-15 10:45:20 ET  live HWM: triggered but 0 shares fit (cash $16.34, risk 1.57 a share)
+2026-12-15 10:45:22 ET  risk PASS [orb] MMED x44 limit 20.44 stop 20.24 target 20.84 max loss $8.8 
+2026-12-15 10:45:22 ET    PLACED [orb] MMED id 2f7b875d-a85b-42d7-9903-47adec67fe48 status pending_new

@@ -3,46 +3,24 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "TKO",
+      "symbol": "MMED",
       "side": "buy",
-      "qty": "4",
+      "qty": "44",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "218.24",
+      "limit_price": "20.44",
       "order_class": "bracket",
-      "take_profit_limit_price": "218.58",
-      "stop_loss_stop_price": "218.07",
-      "why": "opening-range breakout at 10:05 AM, backtest 2R avg +0.27R (fired 39 of 59 sessions)",
+      "take_profit_limit_price": "20.84",
+      "stop_loss_stop_price": "20.24",
+      "why": "opening-range breakout at 10:45 AM, backtest 2R avg +0.39R (fired 29 of 59 sessions)",
       "plan": {
-        "entry": 218.24,
-        "stop": 218.07,
-        "target": 218.58,
-        "risk_per_share": 0.17,
-        "max_loss": 0.68,
+        "entry": 20.44,
+        "stop": 20.24,
+        "target": 20.84,
+        "risk_per_share": 0.2,
+        "max_loss": 8.8,
         "setup": "orb",
-        "entry_time": "10:05 AM",
-        "flat_by": "15:55"
-      }
-    },
-    {
-      "symbol": "VNO",
-      "side": "buy",
-      "qty": "1",
-      "type": "limit",
-      "time_in_force": "day",
-      "limit_price": "36.56",
-      "order_class": "bracket",
-      "take_profit_limit_price": "36.78",
-      "stop_loss_stop_price": "36.45",
-      "why": "opening-range breakout at 10:10 AM, backtest 2R avg +0.15R (fired 30 of 59 sessions)",
-      "plan": {
-        "entry": 36.56,
-        "stop": 36.45,
-        "target": 36.78,
-        "risk_per_share": 0.11,
-        "max_loss": 0.11,
-        "setup": "orb",
-        "entry_time": "10:10 AM",
+        "entry_time": "10:45 AM",
         "flat_by": "15:55"
       }
     }
