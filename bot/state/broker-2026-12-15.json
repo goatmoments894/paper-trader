@@ -1,3 +1,73 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "status": "placed",
+      "date": "2026-12-15",
+      "symbol": "BIP",
+      "side": "buy",
+      "kind": "entry",
+      "how": "open",
+      "qty": "9",
+      "max_loss": 4.23,
+      "id": "2fbb6915-0c6a-405c-b8da-7061ca8ec362",
+      "client_order_id": "pb-open-2026-12-15-BIP-1797342462",
+      "plan": {
+        "entry": 47.21,
+        "stop": 46.74,
+        "target": 48.15,
+        "risk_per_share": 0.47,
+        "max_loss": 4.23,
+        "setup": "open",
+        "entry_time": "9:30 AM",
+        "flat_by": "15:55"
+      },
+      "why": "buy at the open, bull_flag, backtest 2R avg +0.40R over 57 sessions; ref 47.02 (2026-12-14T20:59:55)"
+    },
+    {
+      "status": "placed",
+      "date": "2026-12-15",
+      "symbol": "CELH",
+      "side": "buy",
+      "kind": "entry",
+      "how": "open",
+      "qty": "1",
+      "max_loss": 0.35,
+      "id": "81ce7de2-765e-4110-bc6a-2a09463877fd",
+      "client_order_id": "pb-open-2026-12-15-CELH-1797342462",
+      "plan": {
+        "entry": 34.66,
+        "stop": 34.31,
+        "target": 35.36,
+        "risk_per_share": 0.35,
+        "max_loss": 0.35,
+        "setup": "open",
+        "entry_time": "9:30 AM",
+        "flat_by": "15:55"
+      },
+      "why": "buy at the open, bull_flag, backtest 2R avg +0.39R over 59 sessions; ref 34.52 (2026-12-14T20:59:57)"
+    },
+    {
+      "status": "placed",
+      "date": "2026-12-15",
+      "symbol": "TME",
+      "side": "buy",
+      "kind": "entry",
+      "how": "open",
+      "qty": "1",
+      "max_loss": 0.11,
+      "id": "ac8b8e19-2a2d-43b1-9a43-971079ab48c7",
+      "client_order_id": "pb-open-2026-12-15-TME-1797342462",
+      "plan": {
+        "entry": 10.55,
+        "stop": 10.44,
+        "target": 10.77,
+        "risk_per_share": 0.11,
+        "max_loss": 0.11,
+        "setup": "open",
+        "entry_time": "9:30 AM",
+        "flat_by": "15:55"
+      },
+      "why": "buy at the open, bull_flag, backtest 2R avg +0.15R over 59 sessions; ref 10.51 (2026-12-14T20:59:56)"
+    }
+  ]
 }

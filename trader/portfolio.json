@@ -1,4 +1,9 @@
 {
-  "cash": 944.16,
-  "positions": []
+  "cash": 930.04,
+  "positions": [
+    {
+      "symbol": "TME",
+      "qty": 1.0
+    }
+  ]
 }
