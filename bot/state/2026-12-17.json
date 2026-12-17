@@ -103,5 +103,6 @@
     "MDLN",
     "RBLX",
     "TME"
-  ]
+  ],
+  "flat": true
 }
