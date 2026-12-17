@@ -1,0 +1,53 @@
+2026-12-17 13:00:23 ET  plan: account PA...47 (paper), cash $927.7
+2026-12-17 13:02:53 ET  scan: Daily scan, Thu 2026-12-17 13:00 ET, closes through 2026-12-16 (Yahoo spark, daily closes only). | Fetched 5,930 of 5,930 charts. 748 passed the liquidity filter ($5+ and 1,000,000+ shares), 10 had under 30 days; 738 scanned. | 276 charts matched a setup: 38 20-day closing-high breakout, 49 bull flag, 60 reclaimed the 20-day average, 110 oversold (RSI under 30), 76 oversold bounce.
+2026-12-17 13:02:53 ET  candidates (40): MU, AVGO, CSCO, PLTR, WDC, APP, ANET, IRDM, IBM, JBL, RBLX, FTNT, BSX, AKAM, FLEX, MDLN, AMT, CCI, CHTR, RYTM, FRVO, CPNG, TXG, S, NRG, VIAV, BBIO, SHAZ, CDNA, NAVN, BB, RLAY, ERAS, TENB, MGNI, JBS, LIND, CELH, TME, BEPC
+2026-12-17 13:02:54 ET    MU    open 2R -0.068R, 1R -0.103R drop | breakout 2R -0.057R (fired 31), 1R -0.090R drop
+2026-12-17 13:02:54 ET    AVGO  open 2R -0.053R, 1R -0.097R drop | breakout 2R -0.081R (fired 31), 1R -0.082R drop
+2026-12-17 13:02:55 ET    CSCO  open 2R +0.022R, 1R +0.032R drop | breakout 2R +0.247R (fired 35), 1R +0.099R WATCH
+2026-12-17 13:02:55 ET    PLTR  open 2R -0.036R, 1R +0.034R drop | breakout 2R -0.260R (fired 31), 1R -0.210R drop
+2026-12-17 13:02:56 ET    WDC   open 2R +0.034R, 1R -0.103R drop | breakout 2R -0.100R (fired 36), 1R +0.091R drop
+2026-12-17 13:02:57 ET    APP   open 2R -0.069R, 1R -0.103R drop | breakout 2R -0.141R (fired 32), 1R -0.128R drop
+2026-12-17 13:02:57 ET    ANET  open 2R -0.185R, 1R -0.180R drop | breakout 2R -0.111R (fired 30), 1R +0.024R drop
+2026-12-17 13:02:58 ET    IRDM  open 2R -0.122R, 1R -0.016R drop | breakout 2R -0.280R (fired 32), 1R -0.174R drop
+2026-12-17 13:02:58 ET    IBM   open 2R +0.034R, 1R +0.077R drop | breakout 2R +0.055R (fired 34), 1R -0.055R drop
+2026-12-17 13:02:59 ET    JBL   open 2R -0.038R, 1R -0.054R drop | breakout 2R -0.287R (fired 29), 1R -0.110R drop
+2026-12-17 13:03:00 ET    RBLX  open 2R -0.039R, 1R -0.138R drop | breakout 2R +0.095R (fired 35), 1R +0.045R WATCH
+2026-12-17 13:03:00 ET    FTNT  open 2R +0.220R, 1R +0.069R KEEP | breakout 2R +0.143R (fired 29), 1R +0.029R WATCH
+2026-12-17 13:03:01 ET    BSX   open 2R -0.037R, 1R +0.009R drop | breakout 2R +0.050R (fired 29), 1R +0.011R WATCH
+2026-12-17 13:03:01 ET    AKAM  open 2R -0.080R, 1R -0.241R drop | breakout 2R +0.171R (fired 28), 1R +0.110R WATCH
+2026-12-17 13:03:02 ET    FLEX  open 2R -0.172R, 1R -0.379R drop | breakout 2R +0.008R (fired 34), 1R +0.000R drop
+2026-12-17 13:03:03 ET    MDLN  open 2R +0.282R, 1R +0.138R KEEP | breakout 2R +0.108R (fired 36), 1R -0.028R WATCH
+2026-12-17 13:03:03 ET    AMT   open 2R -0.026R, 1R -0.092R drop | breakout 2R -0.134R (fired 31), 1R -0.140R drop
+2026-12-17 13:03:04 ET    CCI   open 2R -0.149R, 1R -0.168R drop | breakout 2R -0.004R (fired 31), 1R -0.029R drop
+2026-12-17 13:03:04 ET    CHTR  open 2R -0.272R, 1R -0.207R drop | breakout 2R -0.070R (fired 42), 1R -0.214R drop
+2026-12-17 13:03:05 ET    RYTM  open 2R -0.280R, 1R +0.077R drop | breakout 2R +0.207R (fired 22), 1R -0.010R WATCH
+2026-12-17 13:03:06 ET    FRVO  open 2R -0.069R, 1R -0.379R drop | breakout 2R +0.101R (fired 28), 1R -0.135R drop
+2026-12-17 13:03:06 ET    CPNG  open 2R +0.223R, 1R -0.005R KEEP | breakout 2R +0.305R (fired 33), 1R +0.222R WATCH
+2026-12-17 13:03:07 ET    TXG   open 2R +0.086R, 1R -0.172R drop | breakout 2R +0.253R (fired 35), 1R +0.110R WATCH
+2026-12-17 13:03:07 ET    S     open 2R +0.306R, 1R +0.034R KEEP | breakout 2R +0.087R (fired 32), 1R +0.022R WATCH
+2026-12-17 13:03:08 ET    NRG   open 2R -0.041R, 1R -0.034R drop | breakout 2R -0.146R (fired 35), 1R -0.146R drop
+2026-12-17 13:03:09 ET    VIAV  open 2R -0.224R, 1R -0.310R drop | breakout 2R +0.033R (fired 32), 1R -0.002R drop
+2026-12-17 13:03:09 ET    BBIO  open 2R +0.011R, 1R -0.010R drop | breakout 2R -0.144R (fired 36), 1R -0.170R drop
+2026-12-17 13:03:10 ET    SHAZ  open 2R -0.586R, 1R -0.655R drop | breakout 2R -0.125R (fired 34), 1R -0.017R drop
+2026-12-17 13:03:10 ET    CDNA  open 2R +0.241R, 1R +0.069R KEEP | breakout 2R +0.268R (fired 32), 1R +0.164R WATCH
+2026-12-17 13:03:11 ET    NAVN  open 2R +0.210R, 1R +0.103R KEEP | breakout 2R -0.010R (fired 40), 1R -0.082R drop
+2026-12-17 13:03:12 ET    BB    open 2R +0.034R, 1R -0.103R drop | breakout 2R -0.022R (fired 33), 1R -0.042R drop
+2026-12-17 13:03:12 ET    RLAY  open 2R +0.138R, 1R -0.069R drop | breakout 2R +0.119R (fired 37), 1R +0.036R WATCH
+2026-12-17 13:03:13 ET    ERAS  open 2R -0.224R, 1R -0.241R drop | breakout 2R +0.062R (fired 34), 1R -0.157R drop
+2026-12-17 13:03:13 ET    TENB  open 2R +0.397R, 1R +0.207R KEEP | breakout 2R +0.186R (fired 31), 1R +0.035R WATCH
+2026-12-17 13:03:14 ET    MGNI  open 2R +0.169R, 1R +0.231R KEEP | breakout 2R -0.318R (fired 33), 1R -0.251R drop
+2026-12-17 13:03:15 ET    JBS   open 2R +0.059R, 1R -0.031R KEEP | breakout 2R +0.119R (fired 33), 1R +0.022R WATCH
+2026-12-17 13:03:15 ET    LIND  open 2R +0.096R, 1R +0.096R KEEP | breakout 2R +0.019R (fired 25), 1R +0.106R drop
+2026-12-17 13:03:16 ET    CELH  open 2R +0.341R, 1R +0.069R KEEP | breakout 2R +0.049R (fired 39), 1R -0.173R drop
+2026-12-17 13:03:16 ET    TME   open 2R +0.207R, 1R +0.235R KEEP | breakout 2R +0.086R (fired 27), 1R +0.059R WATCH
+2026-12-17 13:03:17 ET    BEPC  open 2R +0.043R, 1R +0.097R drop | breakout 2R -0.058R (fired 34), 1R -0.057R drop
+2026-12-17 13:03:17 ET  intraday watchlist: CPNG (+0.30R), CDNA (+0.27R), TXG (+0.25R), CSCO (+0.25R), RYTM (+0.21R), TENB (+0.19R), AKAM (+0.17R), FTNT (+0.14R), RLAY (+0.12R), JBS (+0.12R), MDLN (+0.11R), RBLX (+0.10R), S (+0.09R), TME (+0.09R), BSX (+0.05R)
+2026-12-17 13:03:17 ET  plan: no open trade today
+2026-12-17 13:03:19 ET  live CDNA: triggered at 12:45 PM, 18 min ago: too late, not taken
+2026-12-17 13:03:19 ET  live CSCO: triggered at 9:50 AM, 193 min ago: too late, not taken
+2026-12-17 13:03:19 ET  live TENB: triggered at 9:50 AM, 193 min ago: too late, not taken
+2026-12-17 13:03:20 ET  live FTNT: triggered at 11:40 AM, 83 min ago: too late, not taken
+2026-12-17 13:03:20 ET  live RLAY: triggered at 10:05 AM, 178 min ago: too late, not taken
+2026-12-17 13:03:21 ET  live MDLN: triggered at 10:05 AM, 178 min ago: too late, not taken
+2026-12-17 13:03:21 ET  live RBLX: triggered at 10:15 AM, 168 min ago: too late, not taken
+2026-12-17 13:03:21 ET  live TME: triggered at 10:00 AM, 183 min ago: too late, not taken
