@@ -3,24 +3,24 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "MMED",
+      "symbol": "RYTM",
       "side": "buy",
-      "qty": "44",
+      "qty": "7",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "20.44",
+      "limit_price": "128.24",
       "order_class": "bracket",
-      "take_profit_limit_price": "20.84",
-      "stop_loss_stop_price": "20.24",
-      "why": "opening-range breakout at 10:45 AM, backtest 2R avg +0.39R (fired 29 of 59 sessions)",
+      "take_profit_limit_price": "128.74",
+      "stop_loss_stop_price": "127.99",
+      "why": "opening-range breakout at 2:00 PM, backtest 2R avg +0.21R (fired 22 of 47 sessions)",
       "plan": {
-        "entry": 20.44,
-        "stop": 20.24,
-        "target": 20.84,
-        "risk_per_share": 0.2,
-        "max_loss": 8.8,
+        "entry": 128.24,
+        "stop": 127.99,
+        "target": 128.74,
+        "risk_per_share": 0.25,
+        "max_loss": 1.75,
         "setup": "orb",
-        "entry_time": "10:45 AM",
+        "entry_time": "2:00 PM",
         "flat_by": "15:55"
       }
     }

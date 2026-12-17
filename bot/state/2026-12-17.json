@@ -1,6 +1,30 @@
 {
   "date": "2026-12-17",
-  "orders": [],
+  "orders": [
+    {
+      "status": "placed",
+      "date": "2026-12-17",
+      "symbol": "RYTM",
+      "side": "buy",
+      "kind": "entry",
+      "how": "orb",
+      "qty": "7",
+      "max_loss": 1.75,
+      "id": "f3bf982c-a333-44e2-b658-459d50f6e0a7",
+      "client_order_id": "pb-orb-2026-12-17-RYTM-1797534323",
+      "plan": {
+        "entry": 128.24,
+        "stop": 127.99,
+        "target": 128.74,
+        "risk_per_share": 0.25,
+        "max_loss": 1.75,
+        "setup": "orb",
+        "entry_time": "2:00 PM",
+        "flat_by": "15:55"
+      },
+      "why": "opening-range breakout at 2:00 PM, backtest 2R avg +0.21R (fired 22 of 47 sessions)"
+    }
+  ],
   "is_trading_day": true,
   "trading_day_checked": true,
   "orb_watch": [
