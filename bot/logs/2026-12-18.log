@@ -57,3 +57,5 @@
 2026-12-18 13:25:21 ET  risk PASS [orb] MU x1 limit 807.89 stop 795.22 target 833.23 max loss $12.67 
 2026-12-18 13:25:21 ET    PLACED [orb] MU id 70ac54b2-16e7-499d-b480-21b014d7d4a3 status pending_new
 2026-12-18 15:55:22 ET  ERROR RuntimeError: DELETE /v2/positions/MU -> 403 {"available":"0","code":40310000,"existing_qty":"1","held_for_orders":"1","message":"insufficient qty available for order (requested: 1, available: 0)","symbol":"MU"}
+2026-12-18 16:05:22 ET  flatten: closing MU 1 shares (order f1066036-cbda-4227-a723-81183e8a2a16)
+2026-12-18 16:05:22 ET  report: wrote /home/runner/work/paper-trader/paper-trader/reports/2026-12-18.md (P&L $0.00)

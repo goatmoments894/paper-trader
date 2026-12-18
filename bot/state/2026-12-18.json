@@ -60,5 +60,7 @@
     "COHR",
     "ECHO",
     "PLD"
-  ]
+  ],
+  "flat": true,
+  "reported": true
 }
