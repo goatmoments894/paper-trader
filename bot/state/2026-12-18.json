@@ -1,6 +1,30 @@
 {
   "date": "2026-12-18",
-  "orders": [],
+  "orders": [
+    {
+      "status": "placed",
+      "date": "2026-12-18",
+      "symbol": "MU",
+      "side": "buy",
+      "kind": "entry",
+      "how": "orb",
+      "qty": "1",
+      "max_loss": 12.67,
+      "id": "70ac54b2-16e7-499d-b480-21b014d7d4a3",
+      "client_order_id": "pb-orb-2026-12-18-MU-1797618321",
+      "plan": {
+        "entry": 807.89,
+        "stop": 795.22,
+        "target": 833.23,
+        "risk_per_share": 12.67,
+        "max_loss": 12.67,
+        "setup": "orb",
+        "entry_time": "1:25 PM",
+        "flat_by": "15:55"
+      },
+      "why": "opening-range breakout at 1:25 PM, backtest 2R avg +0.09R (fired 32 of 58 sessions)"
+    }
+  ],
   "is_trading_day": true,
   "trading_day_checked": true,
   "orb_watch": [

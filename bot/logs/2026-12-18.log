@@ -53,3 +53,6 @@
 2026-12-18 12:51:14 ET  live COHR: triggered at 11:50 AM, 61 min ago: too late, not taken
 2026-12-18 12:51:15 ET  live ECHO: triggered at 9:55 AM, 176 min ago: too late, not taken
 2026-12-18 12:51:15 ET  live PLD: triggered at 9:50 AM, 181 min ago: too late, not taken
+2026-12-18 13:25:20 ET  live MU: TRIGGERED 1:25 PM at 807.52 (range 786.44-804.00), live 807.08 (2026-12-18T18:25:17)
+2026-12-18 13:25:21 ET  risk PASS [orb] MU x1 limit 807.89 stop 795.22 target 833.23 max loss $12.67 
+2026-12-18 13:25:21 ET    PLACED [orb] MU id 70ac54b2-16e7-499d-b480-21b014d7d4a3 status pending_new

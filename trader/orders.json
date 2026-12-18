@@ -3,24 +3,24 @@
   "paper": true,
   "orders": [
     {
-      "symbol": "RYTM",
+      "symbol": "MU",
       "side": "buy",
-      "qty": "7",
+      "qty": "1",
       "type": "limit",
       "time_in_force": "day",
-      "limit_price": "128.24",
+      "limit_price": "807.89",
       "order_class": "bracket",
-      "take_profit_limit_price": "128.74",
-      "stop_loss_stop_price": "127.99",
-      "why": "opening-range breakout at 2:00 PM, backtest 2R avg +0.21R (fired 22 of 47 sessions)",
+      "take_profit_limit_price": "833.23",
+      "stop_loss_stop_price": "795.22",
+      "why": "opening-range breakout at 1:25 PM, backtest 2R avg +0.09R (fired 32 of 58 sessions)",
       "plan": {
-        "entry": 128.24,
-        "stop": 127.99,
-        "target": 128.74,
-        "risk_per_share": 0.25,
-        "max_loss": 1.75,
+        "entry": 807.89,
+        "stop": 795.22,
+        "target": 833.23,
+        "risk_per_share": 12.67,
+        "max_loss": 12.67,
         "setup": "orb",
-        "entry_time": "2:00 PM",
+        "entry_time": "1:25 PM",
         "flat_by": "15:55"
       }
     }
