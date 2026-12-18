@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-18",
+  "orders": [],
+  "is_trading_day": true,
+  "trading_day_checked": true,
+  "orb_watch": [
+    {
+      "symbol": "TSEM",
+      "avg_r": 0.1,
+      "fired": 32,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "MU",
+      "avg_r": 0.093,
+      "fired": 32,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    }
+  ],
+  "planned": true,
+  "cancelled_unfilled": true,
+  "orb_skipped": [
+    "QNT",
+    "HWM",
+    "DG",
+    "AKAM",
+    "TENB",
+    "IBM",
+    "RBLX",
+    "COHR",
+    "ECHO",
+    "PLD"
+  ]
+}
