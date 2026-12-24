@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-24",
+  "orders": [],
+  "is_trading_day": true,
+  "trading_day_checked": true,
+  "orb_watch": [
+    {
+      "symbol": "SCHW",
+      "avg_r": 0.2,
+      "fired": 28,
+      "sessions": 58,
+      "setups": [
+        "breakout_20d"
+      ]
+    }
+  ],
+  "planned": true,
+  "cancelled_unfilled": true,
+  "orb_skipped": [
+    "ZTS",
+    "DIS",
+    "GE",
+    "NFLX",
+    "WMB",
+    "V",
+    "CPRT",
+    "KMI",
+    "PCG",
+    "FOXA",
+    "BSX",
+    "GM",
+    "CMCSA",
+    "GEN"
+  ]
+}
