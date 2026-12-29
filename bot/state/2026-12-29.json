@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-29",
+  "orders": [],
+  "is_trading_day": true,
+  "trading_day_checked": true,
+  "orb_watch": [
+    {
+      "symbol": "CPNG",
+      "avg_r": 0.382,
+      "fired": 32,
+      "sessions": 57,
+      "setups": [
+        "bull_flag"
+      ]
+    },
+    {
+      "symbol": "JD",
+      "avg_r": 0.356,
+      "fired": 26,
+      "sessions": 57,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "DT",
+      "avg_r": 0.204,
+      "fired": 29,
+      "sessions": 57,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "DG",
+      "avg_r": 0.202,
+      "fired": 30,
+      "sessions": 57,
+      "setups": [
+        "breakout_20d"
+      ]
+    },
+    {
+      "symbol": "STX",
+      "avg_r": 0.179,
+      "fired": 31,
+      "sessions": 57,
+      "setups": [
+        "bull_flag"
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "avg_r": 0.056,
+      "fired": 33,
+      "sessions": 57,
+      "setups": [
+        "breakout_20d",
+        "bull_flag"
+      ]
+    }
+  ],
+  "planned": true,
+  "cancelled_unfilled": true,
+  "orb_skipped": [
+    "CPRT",
+    "MCD",
+    "TENB",
+    "RBRK",
+    "CMCSA",
+    "VOD",
+    "MCHP",
+    "ECHO"
+  ]
+}
